@@ -6,7 +6,7 @@
 
 A collection of Python-based automation tools designed to streamline Risk Management Framework (RMF) and eMASS workflows for Information System Security Officers (ISSOs) and security teams.
 
-## 🎯 Purpose
+## Purpose
 
 Managing the RMF authorization lifecycle involves extensive manual tracking, documentation, and coordination. This toolkit aims to:
 
@@ -16,7 +16,7 @@ Managing the RMF authorization lifecycle involves extensive manual tracking, doc
 - **Standardize processes** across authorization packages
 - **Enable continuous monitoring** through automated evidence collection
 
-## ✨ Features
+## Features
 
 ### Current Tools
 
@@ -64,7 +64,7 @@ DISA STIG checklist analysis and gap identification.
 - Remediation guidance mapping
 - Integration with vulnerability scanners
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -135,7 +135,7 @@ python poam_tracker.py --input poams.json --output report.csv
 python poam_tracker.py --report-only
 ```
 
-## 📊 Sample Output
+## Sample Output
 
 ```
 ╔════════════════════════════════════════════════════════════╗
@@ -192,7 +192,7 @@ aws:
   profile: "govcloud"
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 RMF-Automation-Toolkit/
@@ -230,7 +230,7 @@ RMF-Automation-Toolkit/
     └── api_reference.md
 ```
 
-## 🔒 Security Considerations
+## Security Considerations
 
 **Important:** This toolkit is designed for **unclassified** use only.
 
@@ -258,7 +258,7 @@ RMF-Automation-Toolkit/
    - Maintain audit trails for compliance
    - Review logs regularly
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
@@ -283,7 +283,7 @@ pytest
 black src/
 ```
 
-## 📝 Roadmap
+## Roadmap
 
 ### Phase 1 (Current)
 - [x] POAM tracking and reporting
@@ -302,28 +302,28 @@ black src/
 - [ ] Multi-system tracking
 - [ ] Advanced analytics and ML-based predictions
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - NIST for the Risk Management Framework guidance
 - DISA for STIG resources
 - The cybersecurity community for continuous knowledge sharing
 
-## 📞 Contact
+## Contact
 
-**Hunter Douglas Fairbanks**
+**Hunter Fairbanks**
 - LinkedIn: [linkedin.com/in/h-fairbanks](https://linkedin.com/in/h-fairbanks)
 - Email: hunterdfairbanks@gmail.com
 - GitHub: [@hunterdfairbanks](https://github.com/hunterdfairbanks)
 
-## ⭐ Star History
+## Star History
 
 If you find this toolkit useful, please consider giving it a star! It helps others discover the project.
 
-## 📚 Additional Resources
+## Additional Resources
 
 - [NIST RMF Overview](https://csrc.nist.gov/projects/risk-management/about-rmf)
 - [eMASS Documentation](https://www.emasssupport.com/)
